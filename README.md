@@ -17,3 +17,7 @@ Open the notebooks in Jupyter, review the dependency cells and replace local fil
 Pick a sentence from the PDF and write a question that paraphrases it. Compare the retrieved passages for the sentence and the question. Then vary the chunk size and check whether the top result still contains enough context to answer the question.
 
 Written by Ashmit Rana.
+
+## License
+
+The [MIT License](LICENSE) covers original notebook code. Input documents, extracted text and third-party embedding models retain their own terms.
